@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SurahSync — Follow Quran Recitation Word by Word</title>
+  <meta name="description" content="Follow Quran recitation word by word with synchronized English transliteration, one-tap Arabic script and translation, slow playback, and range looping. Launching on iOS and Android ahead of Ramadan 2027.">
+  <link rel="canonical" href="https://surahsync.com/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="SurahSync home">
+        <svg class="brand-mark" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false">
+          <defs>
+            <radialGradient id="hdr-bg" cx="50%" cy="36%" r="78%">
+              <stop offset="0" stop-color="#1F222A"/>
+              <stop offset="1" stop-color="#0E0F12"/>
+            </radialGradient>
+            <linearGradient id="hdr-gold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#F0D277"/>
+              <stop offset="1" stop-color="#C2931C"/>
+            </linearGradient>
+            <mask id="hdr-cut">
+              <rect width="1024" height="1024" fill="#fff"/>
+              <circle cx="600" cy="436" r="268" fill="#000"/>
+            </mask>
+            <filter id="hdr-glow" x="-100%" y="-50%" width="300%" height="200%">
+              <feGaussianBlur stdDeviation="22"/>
+            </filter>
+          </defs>
+          <rect width="1024" height="1024" rx="230" fill="url(#hdr-bg)"/>
+          <circle cx="464" cy="516" r="304" fill="url(#hdr-gold)" mask="url(#hdr-cut)"/>
+          <rect x="478" y="414" width="44" height="120" rx="22" fill="#F5F2EB" opacity=".55"/>
+          <rect x="552" y="364" width="44" height="220" rx="22" fill="#F5F2EB" opacity=".8"/>
+          <rect x="626" y="314" width="44" height="320" rx="22" fill="#D4AF37" filter="url(#hdr-glow)" opacity=".7"/>
+          <rect x="626" y="314" width="44" height="320" rx="22" fill="#E5C158"/>
+          <rect x="700" y="374" width="44" height="200" rx="22" fill="#F5F2EB" opacity=".8"/>
+          <rect x="774" y="424" width="44" height="100" rx="22" fill="#F5F2EB" opacity=".55"/>
+        </svg>
+        <span>SurahSync</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#features">Features</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="#support">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>iOS &amp; Android · Launching ahead of Ramadan 2027</span>
+          </div>
+
+          <h1 class="hero-title">Follow Quran recitation word by word — even if you can't read Arabic yet.</h1>
+
+          <p class="hero-subtitle">
+            SurahSync keeps every spoken word highlighted in real time over clean English transliteration, with Arabic script and Saheeh International translation just one tap away. Built for calm, focused listening and memorization on iOS and Android ahead of Ramadan 2027.
+          </p>
+
+          <div class="hero-actions">
+            <a class="cta-primary" href="#features">Explore Features</a>
+            <a class="cta-secondary" href="mailto:support@surahsync.com">Contact Support</a>
+          </div>
+
+          <div class="hero-trust" aria-label="Core commitments">
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              No account required
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              Zero ads
+            </span>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              Free core forever
+            </span>
+          </div>
+        </div>
+
+        <aside class="preview-card" aria-label="Al-Ikhlas 112:1 synchronized word preview">
+          <div class="preview-header">
+            <div class="preview-surah">
+              <span class="preview-surah-title">Al-Ikhlas · The Sincerity</span>
+              <span class="preview-surah-meta">Surah 112 · 4 ayat</span>
+            </div>
+            <span class="preview-ayah-badge">Ayah 112:1</span>
+          </div>
+
+          <div class="preview-toggles" aria-label="Display layers">
+            <span class="toggle-pill toggle-pill--active">Transliteration · On</span>
+            <span class="toggle-pill">Arabic · One tap</span>
+            <span class="toggle-pill">Translation · One tap</span>
+          </div>
+
+          <div class="preview-ayah-stage">
+            <p class="preview-arabic" lang="ar" dir="rtl">
+              قُلْ هُوَ <span class="word-active-ar">ٱللَّهُ</span> أَحَدٌ
+            </p>
+
+            <p class="preview-translit" aria-label="Synchronized transliteration: Qul huwa Allahu ahad, with Allahu highlighted">
+              <span class="word-token">Qul</span>
+              <span class="word-token">huwa</span>
+              <span class="word-token word-token--active">Allāhu</span>
+              <span class="word-token">aḥad</span>
+            </p>
+
+            <p class="preview-translation">
+              Say, "He is Allāh, [who is] One,
+            </p>
+          </div>
+
+          <div class="preview-player">
+            <div class="preview-player-left">
+              <span class="play-circle" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="7 4 20 12 7 20 7 4"/>
+                </svg>
+              </span>
+              <div class="preview-player-info">
+                <span class="preview-reciter">Word-by-Word Audio Sync</span>
+                <span class="preview-progress-label">Tap any word to seek · 0.5x – 1.5x</span>
+              </div>
+            </div>
+            <div class="preview-chips">
+              <span class="mini-chip">0.75x</span>
+              <span class="mini-chip">Loop</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Designed for clarity</span>
+          <h2 class="section-title">Everything you need to follow along with confidence</h2>
+          <p class="section-desc">
+            A distraction-free Quran reader and audio companion focused on precision word tracking, gentle pacing, and respect for your privacy.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 7V4h16v3"/>
+                <path d="M9 20h6"/>
+                <path d="M12 4v16"/>
+              </svg>
+            </div>
+            <h3>Word-by-Word Transliteration Sync</h3>
+            <p>
+              English transliteration is on by default so you never lose your place while listening. Toggle Uthmani Arabic script and Saheeh International translation on or off with a single tap.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="17 1 21 5 17 9"/>
+                <path d="M3 11V9a4 4 0 0 1 4-4h14"/>
+                <polyline points="7 23 3 19 7 15"/>
+                <path d="M21 13v2a4 4 0 0 1-4 4H3"/>
+              </svg>
+            </div>
+            <h3>Loop &amp; Master at Your Pace</h3>
+            <p>
+              Repeat a single ayah or a custom verse range, slow pitch-preserved audio down to 0.5x for careful pronunciation, and tap any word to jump straight to that moment in the recitation.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
+                <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>
+              </svg>
+            </div>
+            <h3>Background &amp; Lock-Screen Listening</h3>
+            <p>
+              Keep listening during your commute or daily routine with native lock-screen media controls. SurahSync launches with free core playback, zero ads, and zero account required to start.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3>Free Forever Core + Optional Pro</h3>
+            <p>
+              Al-Fatihah, five daily short surahs, and the complete Quran text remain free forever. Optional Pro unlocks word-by-word sync across all 114 surahs and the full reciter catalog.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="support-section" id="support">
+      <div class="container">
+        <div class="support-card">
+          <div class="support-copy">
+            <h2>Publisher &amp; Support</h2>
+            <p>
+              SurahSync is published by <strong>Yusmin LLC</strong>. For product questions, subscription assistance, or privacy inquiries, reach our team directly at <a href="mailto:support@surahsync.com">support@surahsync.com</a>.
+            </p>
+          </div>
+          <div class="support-actions">
+            <a class="cta-primary" href="mailto:support@surahsync.com">support@surahsync.com</a>
+            <a class="cta-secondary" href="privacy.html">Privacy Policy</a>
+            <a class="cta-secondary" href="terms.html">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="footer-brand" href="index.html">
+          <svg class="brand-mark brand-mark--sm" viewBox="0 0 1024 1024" aria-hidden="true" focusable="false">
+            <defs>
+              <radialGradient id="ftr-bg" cx="50%" cy="36%" r="78%">
+                <stop offset="0" stop-color="#1F222A"/>
+                <stop offset="1" stop-color="#0E0F12"/>
+              </radialGradient>
+              <linearGradient id="ftr-gold" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#F0D277"/>
+                <stop offset="1" stop-color="#C2931C"/>
+              </linearGradient>
+              <mask id="ftr-cut">
+                <rect width="1024" height="1024" fill="#fff"/>
+                <circle cx="600" cy="436" r="268" fill="#000"/>
+              </mask>
+            </defs>
+            <rect width="1024" height="1024" rx="230" fill="url(#ftr-bg)"/>
+            <circle cx="464" cy="516" r="304" fill="url(#ftr-gold)" mask="url(#ftr-cut)"/>
+            <rect x="478" y="414" width="44" height="120" rx="22" fill="#F5F2EB" opacity=".55"/>
+            <rect x="552" y="364" width="44" height="220" rx="22" fill="#F5F2EB" opacity=".8"/>
+            <rect x="626" y="314" width="44" height="320" rx="22" fill="#E5C158"/>
+            <rect x="700" y="374" width="44" height="200" rx="22" fill="#F5F2EB" opacity=".8"/>
+            <rect x="774" y="424" width="44" height="100" rx="22" fill="#F5F2EB" opacity=".55"/>
+          </svg>
+          <span>SurahSync</span>
+        </a>
+
+        <div class="footer-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="mailto:support@surahsync.com">support@surahsync.com</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Yusmin LLC. All rights reserved. · Contact: <a href="mailto:support@surahsync.com">support@surahsync.com</a></p>
+        <p class="footer-attribution">
+          Quranic text, translations (Saheeh International), and audio recitations are attributed to Quran Foundation and QuranicAudio; use of these resources does not imply endorsement or affiliation.
+        </p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>SurahSync — Crescent Wave</title>
+  <defs>
+    <radialGradient id="ss-bg" cx="50%" cy="36%" r="78%">
+      <stop offset="0" stop-color="#1F222A"/>
+      <stop offset="1" stop-color="#0E0F12"/>
+    </radialGradient>
+    <linearGradient id="ss-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F0D277"/>
+      <stop offset="1" stop-color="#C2931C"/>
+    </linearGradient>
+    <mask id="ss-cut">
+      <rect width="1024" height="1024" fill="#fff"/>
+      <circle cx="600" cy="436" r="268" fill="#000"/>
+    </mask>
+    <filter id="ss-glow" x="-100%" y="-50%" width="300%" height="200%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" rx="230" fill="url(#ss-bg)"/>
+  <circle cx="464" cy="516" r="304" fill="url(#ss-gold)" mask="url(#ss-cut)"/>
+  <rect x="478" y="414" width="44" height="120" rx="22" fill="#F5F2EB" opacity=".55"/>
+  <rect x="552" y="364" width="44" height="220" rx="22" fill="#F5F2EB" opacity=".8"/>
+  <rect x="626" y="314" width="44" height="320" rx="22" fill="#D4AF37" filter="url(#ss-glow)" opacity=".7"/>
+  <rect x="626" y="314" width="44" height="320" rx="22" fill="#E5C158"/>
+  <rect x="700" y="374" width="44" height="200" rx="22" fill="#F5F2EB" opacity=".8"/>
+  <rect x="774" y="424" width="44" height="100" rx="22" fill="#F5F2EB" opacity=".55"/>
+</svg>
